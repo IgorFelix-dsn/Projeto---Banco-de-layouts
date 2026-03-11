@@ -1,0 +1,73 @@
+/* CSS Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+}
+
+/* Posicionamento e estilização da BARRA LATERAL */
+
+.container{
+    display: flex;
+    width: fit-content;    
+    height: 100%;
+    border: 1px solid transparent;
+    flex-direction: column;
+    background-color: #cccccc;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 2px 2px 8px cyan;
+}
+
+/* Enquadramento dos itens, logo e lista (ul) na BARRA LATERAL*/
+
+nav{
+    padding: 20px 0;
+    margin: 0 10px;
+    height: 100%;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+}
+
+div.nav_logo{
+    display: flex;
+    flex-direction: column;
+}
+
+div.nav_itens{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+/* Estilização do botão HOME com logo ALTERDATA */
+.logo {
+    width: 140px;
+}
+
+a{
+    display: inline-block;
+    text-decoration: none;
+    color:black ;
+}
+
+.developer{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
